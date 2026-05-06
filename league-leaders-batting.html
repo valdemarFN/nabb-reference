@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Batting Leaders | NABB Reference</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top-bar">
+  <span>NABB Reference ®</span>
+  <span>Baseball</span>
+  <span>Seasons</span>
+  <span>Leaders</span>
+  <span>Savant</span>
+  <span>Player Compare</span>
+</header>
+
+<section class="search-header">
+  <div class="logo-area">
+    <div class="baseball-icon">⚾</div>
+    <div class="logo-text">
+      <h1>NABB</h1>
+      <h2>REFERENCE</h2>
+    </div>
+  </div>
+
+  <div class="global-search">
+    <input type="text" placeholder="Enter Person, Team, Section, etc">
+    <button>Search</button>
+  </div>
+</section>
+
+<nav class="nav-bar">
+  <a href="index.html">Welcome</a>
+  <a href="players.html">Players</a>
+  <a href="team-stats.html">Teams</a>
+  <a href="seasons.html?season=14">Seasons</a>
+  <a href="league-leaders-batting.html?season=14">Batting Leaders</a>
+  <a href="league-leaders-pitching.html?season=14">Pitching Leaders</a>
+</nav>
+
+<main class="content-page">
+
+  <section class="leaders-header">
+    <h1 id="leaders-title">Season Leaders</h1>
+
+    <div class="season-nav-buttons">
+      <button id="previous-season-button">« Previous Season</button>
+      <button id="next-season-button">Next Season »</button>
+    </div>
+  </section>
+
+  <div id="leaders-grid" class="leaders-grid"></div>
+
+</main>
+
+<script src="global-search.js"></script>
+<div class="nav-dropdown">
+  <a href="league-leaders.html" class="nav-drop-link">Leaders</a>
+
+  <div class="nav-dropdown-menu">
+    <strong>NABB Hitting Leaders</strong>
+    <a href="league-leaders-batting.html?season=14">Season 14</a>
+    <a href="league-leaders-batting.html?season=13">Season 13</a>
+    <a href="league-leaders-batting.html?season=12">Season 12</a>
+    <a href="league-leaders-batting.html?season=11">Season 11</a>
+    <a href="league-leaders-batting.html?season=10">Season 10</a>
+
+    <strong>NABB Pitching Leaders</strong>
+    <a href="league-leaders-pitching.html?season=14">Season 14</a>
+    <a href="league-leaders-pitching.html?season=13">Season 13</a>
+    <a href="league-leaders-pitching.html?season=12">Season 12</a>
+    <a href="league-leaders-pitching.html?season=11">Season 11</a>
+    <a href="league-leaders-pitching.html?season=10">Season 10</a>
+  </div>
+</div>
+
+<script>
+window.LEADER_TYPE = "batting";
+</script>
+
+</body>
+</html>
